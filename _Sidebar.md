@@ -1,0 +1,15 @@
+# PRD
+
+- [Home](Home)
+- [Current State of the Repo](Current-State)
+- [Problem and Users](Problem-and-Users)
+- [Product Definition](Product-Definition)
+- [Scope](Scope)
+- [Functional Requirements](Functional-Requirements)
+- [What You Already Have](Do-Not-Rebuild)
+- [Gap Ranking and Build Sequence](Gaps-and-Sequence)
+- [Non-Functional Requirements](Non-Functional)
+- [Metrics and Milestones](Metrics-and-Milestones)
+- [Risks](Risks)
+- [Open Questions](Open-Questions)
+- [Appendix: Today's Cold-Start Journey](Cold-Start-Journey)
